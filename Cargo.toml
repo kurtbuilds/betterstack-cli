@@ -2,6 +2,9 @@
 name = "betterstack"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+description = "CLI for Better Stack Telemetry: search logs and manage SQL alerts"
+repository = "https://github.com/kurtbuilds/betterstack-cli"
 
 [dependencies]
 anyhow = "1.0.105"
