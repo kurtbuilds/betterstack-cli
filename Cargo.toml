@@ -1,0 +1,13 @@
+[package]
+name = "betterstack"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive", "env"] }
+jiff = "1.1.1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+toml = "1.2.3"
+ureq = { version = "3.6.0", features = ["json"] }
